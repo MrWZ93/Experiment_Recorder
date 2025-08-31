@@ -1,0 +1,40 @@
+{
+  "application": {
+    "name": "Experiment Data Logger",
+    "version": "1.0.0",
+    "theme": "light"
+  },
+  "file_monitor": {
+    "stability_wait_time": 5,
+    "supported_extensions": [".dat", ".txt", ".csv", ".log", ".bin", ".raw"],
+    "auto_refresh_interval": 2000
+  },
+  "ui": {
+    "window_size": {
+      "width": 1400,
+      "height": 900
+    },
+    "minimum_size": {
+      "width": 1200,
+      "height": 800
+    },
+    "font_size": 10,
+    "auto_save_interval": 5000
+  },
+  "quick_tags": {
+    "Quality": ["Normal", "Abnormal", "Noisy", "Suspicious"],
+    "Attention": ["Important", "Retest", "Discovery", "Skip"],
+    "Environment": ["Interference", "Equipment_Issue", "Condition_Change"],
+    "Status": ["Interrupted", "Restarted", "Completed"]
+  },
+  "export": {
+    "default_format": "excel",
+    "include_file_tags": true,
+    "include_timestamps": true
+  },
+  "database": {
+    "backup_enabled": true,
+    "backup_interval_hours": 24,
+    "max_backups": 10
+  }
+}
